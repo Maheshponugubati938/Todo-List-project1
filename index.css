@@ -1,0 +1,118 @@
+*{
+    padding: 0;
+    margin: 0;
+    /* background-color: black; */
+}
+body{
+    background-color: black;
+}
+.main-container{
+    height: 100vh;
+    width: 500px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    margin: auto;
+    margin-top: 50px;
+    background-color: bisque;
+}
+.todo-container{
+    height: 500px;
+    width: 400px;
+    border: 2px solid black;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    text-align: center;
+    background-color: lightslategray;
+}
+.search-box{
+    margin-top: 20px;
+    height: 70px;
+    /* border: 2px solid black; */
+    border-radius: 5px;
+    margin-left: 40px;
+}
+.search-ele{
+    margin-top: 25px;
+    height: 25px;
+    border-radius: 4px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 17px;
+    margin: 1px;
+    
+}
+input{
+    width: 190px;
+    background-color: whitesmoke;
+}
+#add{
+    width: 80px;
+    cursor: pointer;
+    color: white;
+    background-color: teal;
+    height: 28px;
+}
+.task-list{
+    margin-top: 10px;
+    font-size: 25px;
+    color: white;
+}
+.list-container{
+    /* border: 2px solid yellow; */
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.list-container ul{
+    width: 90%;
+    padding: 0;
+}
+
+.list-container li{
+    list-style: none;
+
+    display: flex;
+    
+    align-items: center;
+    gap: 10px;
+
+    background-color: white;
+    margin-bottom: 10px;
+    padding: 10px 15px;
+
+    border-radius: 8px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.2);
+
+    font-size: 18px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.list-container li button{
+    padding: 4px 8px;
+    cursor: pointer;
+    border: none;
+    border-radius: 4px;
+}
+
+.list-container li button:first-of-type{
+    margin-left: auto;
+    background-color: crimson;
+    color: white;
+}
+
+.list-container li button:last-of-type{
+    background-color: teal;
+    color: white;
+}
+
+.list-container li input[type="checkbox"]{
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
